@@ -1,0 +1,303 @@
+{
+  "windows_tf.npz": {
+    "n_train": 46168,
+    "n_test": 3528,
+    "type_mix_train": {
+      "Cargo": 0.3581,
+      "Tanker": 0.1605,
+      "Passenger": 0.1483,
+      "Fishing": 0.1636,
+      "Sailing": 0.0702,
+      "Pleasure": 0.0355,
+      "Tug": 0.0137,
+      "Other": 0.0443,
+      "Unknown": 0.0059
+    },
+    "type_mix_test": {
+      "Cargo": 0.2979,
+      "Tanker": 0.155,
+      "Passenger": 0.1397,
+      "Fishing": 0.2049,
+      "Sailing": 0.0601,
+      "Pleasure": 0.0782,
+      "Tug": 0.021,
+      "Other": 0.0334,
+      "Unknown": 0.0096
+    },
+    "type_tvd": 0.09509590528292411,
+    "speed_kn": {
+      "train_mean": 7.885079928079096,
+      "test_mean": 7.711185740157538,
+      "ks": 0.03231258136015919
+    },
+    "travel_6h_km": {
+      "train_mean": 70.98914673594071,
+      "test_mean": 66.94700747037561,
+      "ks": 0.06498066216609671
+    },
+    "unseen_test_context_bins": {
+      "abs_lat": 0.0,
+      "abs_lon": 0.0,
+      "rel_east": 3.1494079113126735e-05,
+      "rel_north": 4.72411186696901e-05
+    }
+  },
+  "windows_tf_time.npz": {
+    "n_train": 46016,
+    "n_test": 3781,
+    "type_mix_train": {
+      "Cargo": 0.3471,
+      "Tanker": 0.1618,
+      "Passenger": 0.147,
+      "Fishing": 0.1748,
+      "Sailing": 0.0556,
+      "Pleasure": 0.0382,
+      "Tug": 0.0143,
+      "Other": 0.0537,
+      "Unknown": 0.0075
+    },
+    "type_mix_test": {
+      "Cargo": 0.3076,
+      "Tanker": 0.1391,
+      "Passenger": 0.1439,
+      "Fishing": 0.1793,
+      "Sailing": 0.1153,
+      "Pleasure": 0.0495,
+      "Tug": 0.018,
+      "Other": 0.0391,
+      "Unknown": 0.0082
+    },
+    "type_tvd": 0.0798082283351462,
+    "speed_kn": {
+      "train_mean": 7.846697825245405,
+      "test_mean": 7.66940261755945,
+      "ks": 0.04634917183457732
+    },
+    "travel_6h_km": {
+      "train_mean": 70.07634715629736,
+      "test_mean": 68.41156250566102,
+      "ks": 0.049987178315264225
+    },
+    "unseen_test_context_bins": {
+      "abs_lat": 0.0,
+      "abs_lon": 0.0,
+      "rel_east": 1.4693349789885097e-05,
+      "rel_north": 4.4080049369655294e-05
+    }
+  },
+  "windows_tf_random.npz": {
+    "n_train": 46027,
+    "n_test": 3757,
+    "type_mix_train": {
+      "Cargo": 0.3427,
+      "Tanker": 0.1588,
+      "Passenger": 0.1465,
+      "Fishing": 0.1703,
+      "Sailing": 0.067,
+      "Pleasure": 0.0407,
+      "Tug": 0.0159,
+      "Other": 0.0506,
+      "Unknown": 0.0073
+    },
+    "type_mix_test": {
+      "Cargo": 0.3335,
+      "Tanker": 0.1501,
+      "Passenger": 0.1459,
+      "Fishing": 0.1775,
+      "Sailing": 0.074,
+      "Pleasure": 0.0476,
+      "Tug": 0.0141,
+      "Other": 0.0514,
+      "Unknown": 0.0059
+    },
+    "type_tvd": 0.02195590731919227,
+    "speed_kn": {
+      "train_mean": 7.787104106745481,
+      "test_mean": 7.814977275258059,
+      "ks": 0.014578440115339153
+    },
+    "travel_6h_km": {
+      "train_mean": 69.68123147401073,
+      "test_mean": 69.59080606224671,
+      "ks": 0.017859435469589457
+    },
+    "unseen_test_context_bins": {
+      "abs_lat": 0.0,
+      "abs_lon": 0.0,
+      "rel_east": 1.478721201904593e-05,
+      "rel_north": 0.00013308490817141337
+    }
+  },
+  "windows_tf_region.npz": {
+    "n_train": 17750,
+    "n_test": 8185,
+    "type_mix_train": {
+      "Cargo": 0.2883,
+      "Tanker": 0.1059,
+      "Passenger": 0.3293,
+      "Fishing": 0.1294,
+      "Sailing": 0.0589,
+      "Pleasure": 0.0381,
+      "Tug": 0.0184,
+      "Other": 0.0277,
+      "Unknown": 0.0039
+    },
+    "type_mix_test": {
+      "Cargo": 0.2486,
+      "Tanker": 0.0715,
+      "Passenger": 0.049,
+      "Fishing": 0.3246,
+      "Sailing": 0.1158,
+      "Pleasure": 0.0735,
+      "Tug": 0.02,
+      "Other": 0.0903,
+      "Unknown": 0.0066
+    },
+    "type_tvd": 0.3544594973629191,
+    "speed_kn": {
+      "train_mean": 6.6954025573149805,
+      "test_mean": 5.891960982355579,
+      "ks": 0.15696934447245478
+    },
+    "travel_6h_km": {
+      "train_mean": 52.120995419323386,
+      "test_mean": 49.447694690144395,
+      "ks": 0.21621478658143117
+    },
+    "unseen_test_context_bins": {
+      "abs_lat": 0.0,
+      "abs_lon": 0.999850675354646,
+      "rel_east": 5.4299871037806285e-05,
+      "rel_north": 4.0724903278354713e-05
+    }
+  },
+  "windows_tf_timepurge.npz": {
+    "n_train": 45548,
+    "n_test": 3781,
+    "type_mix_train": {
+      "Cargo": 0.3459,
+      "Tanker": 0.1617,
+      "Passenger": 0.1471,
+      "Fishing": 0.1753,
+      "Sailing": 0.0559,
+      "Pleasure": 0.0381,
+      "Tug": 0.0144,
+      "Other": 0.054,
+      "Unknown": 0.0076
+    },
+    "type_mix_test": {
+      "Cargo": 0.3076,
+      "Tanker": 0.1391,
+      "Passenger": 0.1439,
+      "Fishing": 0.1793,
+      "Sailing": 0.1153,
+      "Pleasure": 0.0495,
+      "Tug": 0.018,
+      "Other": 0.0391,
+      "Unknown": 0.0082
+    },
+    "type_tvd": 0.07899727638948137,
+    "speed_kn": {
+      "train_mean": 7.840474834998388,
+      "test_mean": 7.66940261755945,
+      "ks": 0.04609475576242228
+    },
+    "travel_6h_km": {
+      "train_mean": 69.9715740332633,
+      "test_mean": 68.41156250566102,
+      "ks": 0.04954015337906159
+    },
+    "unseen_test_context_bins": {
+      "abs_lat": 0.0,
+      "abs_lon": 0.0,
+      "rel_east": 1.4693349789885097e-05,
+      "rel_north": 4.4080049369655294e-05
+    }
+  },
+  "windows_tf_regionlat.npz": {
+    "n_train": 19083,
+    "n_test": 8728,
+    "type_mix_train": {
+      "Cargo": 0.2112,
+      "Tanker": 0.0881,
+      "Passenger": 0.197,
+      "Fishing": 0.3671,
+      "Sailing": 0.0423,
+      "Pleasure": 0.0231,
+      "Tug": 0.011,
+      "Other": 0.0555,
+      "Unknown": 0.0046
+    },
+    "type_mix_test": {
+      "Cargo": 0.3011,
+      "Tanker": 0.1202,
+      "Passenger": 0.1785,
+      "Fishing": 0.0981,
+      "Sailing": 0.1274,
+      "Pleasure": 0.0852,
+      "Tug": 0.0259,
+      "Other": 0.0567,
+      "Unknown": 0.0069
+    },
+    "type_tvd": 0.28753353878443016,
+    "speed_kn": {
+      "train_mean": 5.5254196322548745,
+      "test_mean": 7.105319690366373,
+      "ks": 0.2495096796746789
+    },
+    "travel_6h_km": {
+      "train_mean": 41.41155225909216,
+      "test_mean": 59.82284749050188,
+      "ks": 0.26823337057236535
+    },
+    "unseen_test_context_bins": {
+      "abs_lat": 1.0,
+      "abs_lon": 0.3148296669721968,
+      "rel_east": 0.0010757205418067013,
+      "rel_north": 0.00024187799164884408
+    }
+  },
+  "windows_tf_regionblock.npz": {
+    "n_train": 27256,
+    "n_test": 2363,
+    "type_mix_train": {
+      "Cargo": 0.2844,
+      "Tanker": 0.105,
+      "Passenger": 0.2653,
+      "Fishing": 0.1352,
+      "Sailing": 0.0761,
+      "Pleasure": 0.048,
+      "Tug": 0.0171,
+      "Other": 0.0632,
+      "Unknown": 0.0056
+    },
+    "type_mix_test": {
+      "Cargo": 0.0144,
+      "Tanker": 0.014,
+      "Passenger": 0.0042,
+      "Fishing": 0.8168,
+      "Sailing": 0.0229,
+      "Pleasure": 0.0702,
+      "Tug": 0.0123,
+      "Other": 0.0449,
+      "Unknown": 0.0004
+    },
+    "type_tvd": 0.7038190180257942,
+    "speed_kn": {
+      "train_mean": 6.736978404307128,
+      "test_mean": 3.1370465262623686,
+      "ks": 0.494863329971738
+    },
+    "travel_6h_km": {
+      "train_mean": 54.154193407993766,
+      "test_mean": 18.036198478733393,
+      "ks": 0.4889331305031425
+    },
+    "unseen_test_context_bins": {
+      "abs_lat": 0.0,
+      "abs_lon": 0.0,
+      "rel_east": 0.0,
+      "rel_north": 0.0
+    }
+  }
+}

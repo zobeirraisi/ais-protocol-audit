@@ -1,0 +1,4 @@
+# SSI training-scheme pilot; delete after the choice is made.
+{name: pilot_ssi_tf, windows: windows_tf.npz, neighbors: nbr_tf.npz, d_model: 128,
+  n_heads: 4, n_layers: 2, ff: 256, dropout: 0.2, ffn_layers: 2, gat_heads: 4, lr: 0.001,
+  batch_size: 128, eval_batch_size: 2048, epochs: 20, seed: 42, iterative: true, ssi_teacher: true}

@@ -1,0 +1,14 @@
+d_model: 128
+n_heads: 4
+n_layers: 3
+ff: 256
+dropout: 0.1
+lr: 0.0008
+weight_decay: 0.01
+batch_size: 1024
+epochs: 20
+name: time_linear_nodt
+pe_mode: time_linear
+seed: 42
+drop_features:
+- 2

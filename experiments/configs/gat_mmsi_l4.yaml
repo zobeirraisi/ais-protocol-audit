@@ -1,0 +1,8 @@
+# GATransformer tuning variant: depth
+# Reimplementation from the full source article (Yuan et al., Ocean Engineering
+# 326:120902, 2025); see src/model_gatransformer.py for the fidelity notes.
+# Defaults are the source's own: lr 1e-3, dropout 0.5, batch 128, 100 epochs.
+
+{name: gat_mmsi_l4, windows: windows_tf.npz, neighbors: nbr_tf.npz, d_model: 128,
+  n_heads: 4, n_layers: 4, ff: 256, dropout: 0.5, ffn_layers: 2, gat_heads: 4, lr: 0.001,
+  batch_size: 128, eval_batch_size: 2048, epochs: 100, seed: 42}

@@ -1,0 +1,267 @@
+{
+  "name": "mgng_mmsi",
+  "model": "mgformer_nograph",
+  "config": {
+    "name": "mgng_mmsi",
+    "model": "mgformer_nograph",
+    "windows": "windows_tf.npz",
+    "protocol": "impute_mmsi.npz",
+    "tag": "mmsi",
+    "d_model": 128,
+    "n_heads": 4,
+    "n_layers": 4,
+    "ff": 256,
+    "dropout": 0.1,
+    "d_graph": 64,
+    "ggnn_steps": 3,
+    "lr": 0.0006,
+    "weight_decay": 0.01,
+    "batch_size": 256,
+    "eval_batch_size": 2048,
+    "epochs": 40,
+    "w_motion": 0.5,
+    "w_consist": 0.1,
+    "seed": 42
+  },
+  "protocol": {
+    "version": "1.0",
+    "gap_steps": 11,
+    "min_edge_steps": 3,
+    "mask_seed": 1234,
+    "n_waypoints": 256,
+    "min_edge_count": 5,
+    "kmeans_sample": 400000,
+    "kmeans_seed": 0,
+    "windows": "windows_tf.npz",
+    "tag": "mmsi",
+    "graph_source": "train",
+    "total_steps": 36,
+    "n_windows": 53583,
+    "n_edges": 2926
+  },
+  "n_params": 603269,
+  "train_minutes": 1.38,
+  "n_train": 46168,
+  "n_val": 3887,
+  "n_test": 3528,
+  "selected_epoch": 36,
+  "val_score": 0.971947193145752,
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": 0.055863327537008886,
+      "val_mean_km": 2.419508934020996
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.02918057503468231,
+      "val_mean_km": 1.795102596282959
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.025953872290700855,
+      "val_mean_km": 1.6435636281967163
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.023950911584542458,
+      "val_mean_km": 1.5666433572769165
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.02246585759856975,
+      "val_mean_km": 1.5482066869735718
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.02144657132113967,
+      "val_mean_km": 1.5192632675170898
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.020582054375509955,
+      "val_mean_km": 1.3497282266616821
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.02000799297439517,
+      "val_mean_km": 1.3548771142959595
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.01937647699681018,
+      "val_mean_km": 1.2850863933563232
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.01893179430144614,
+      "val_mean_km": 1.3240132331848145
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.018515659072566304,
+      "val_mean_km": 1.2472938299179077
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.01819395074393943,
+      "val_mean_km": 1.2409639358520508
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.017859904375040248,
+      "val_mean_km": 1.206375241279602
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.017623176509354684,
+      "val_mean_km": 1.1654863357543945
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.01736232099512063,
+      "val_mean_km": 1.20944344997406
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.017166254200038714,
+      "val_mean_km": 1.2063556909561157
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.016971685754832735,
+      "val_mean_km": 1.144849419593811
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.01675473526814119,
+      "val_mean_km": 1.1304543018341064
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.016555948441309472,
+      "val_mean_km": 1.1535685062408447
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.01644149697701226,
+      "val_mean_km": 1.2252824306488037
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.016246531143515985,
+      "val_mean_km": 1.0907337665557861
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.01613424218941904,
+      "val_mean_km": 1.0887446403503418
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.015993821178405594,
+      "val_mean_km": 1.0806533098220825
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.015870761136608135,
+      "val_mean_km": 1.059257984161377
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.015750348820037827,
+      "val_mean_km": 1.0289603471755981
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.015639523965061443,
+      "val_mean_km": 1.0620644092559814
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.015521837100180054,
+      "val_mean_km": 1.0363224744796753
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.01544113349449648,
+      "val_mean_km": 1.0286920070648193
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.015374586595184592,
+      "val_mean_km": 1.0153952836990356
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.015292191250516665,
+      "val_mean_km": 0.9955065846443176
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.015220402116532075,
+      "val_mean_km": 1.0051440000534058
+    },
+    {
+      "epoch": 31,
+      "train_loss": 0.01516154608598069,
+      "val_mean_km": 1.0215011835098267
+    },
+    {
+      "epoch": 32,
+      "train_loss": 0.015124066404900183,
+      "val_mean_km": 0.9934552311897278
+    },
+    {
+      "epoch": 33,
+      "train_loss": 0.015051848747467502,
+      "val_mean_km": 0.9801750183105469
+    },
+    {
+      "epoch": 34,
+      "train_loss": 0.015019135319214205,
+      "val_mean_km": 0.9820281863212585
+    },
+    {
+      "epoch": 35,
+      "train_loss": 0.014979119055628973,
+      "val_mean_km": 0.9775439500808716
+    },
+    {
+      "epoch": 36,
+      "train_loss": 0.014973917051154383,
+      "val_mean_km": 0.971947193145752
+    },
+    {
+      "epoch": 37,
+      "train_loss": 0.014957540406305049,
+      "val_mean_km": 0.9732846021652222
+    },
+    {
+      "epoch": 38,
+      "train_loss": 0.014945368126604084,
+      "val_mean_km": 0.9725207686424255
+    },
+    {
+      "epoch": 39,
+      "train_loss": 0.014917096095987528,
+      "val_mean_km": 0.973775327205658
+    }
+  ],
+  "test": {
+    "mean_km": 1.0201860666275024,
+    "median_km": 0.656432032585144,
+    "p90_km": 2.21895706653595,
+    "midgap_mean_km": 1.3495417833328247,
+    "n_steps": 38808,
+    "n_windows": 3528
+  },
+  "linear_interpolation": {
+    "mean_km": 1.6197669506072998,
+    "median_km": 0.8710242509841919,
+    "p90_km": 3.9423651933670043,
+    "midgap_mean_km": 2.201272964477539,
+    "n_steps": 38808,
+    "n_windows": 3528
+  }
+}

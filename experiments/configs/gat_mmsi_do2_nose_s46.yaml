@@ -1,0 +1,6 @@
+# GATransformer -- source's Without-SE variant, seed 46
+# Derived from the sweep winner by src/make_gat_configs.py; do not hand-edit.
+
+{name: gat_mmsi_do2_nose_s46, windows: windows_tf.npz, neighbors: nbr_tf.npz, d_model: 128,
+  n_heads: 4, n_layers: 2, ff: 256, dropout: 0.2, ffn_layers: 2, gat_heads: 4, lr: 0.001,
+  batch_size: 128, eval_batch_size: 2048, epochs: 100, seed: 46, spatial: false}

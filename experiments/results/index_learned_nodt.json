@@ -1,0 +1,50 @@
+{
+  "name": "index_learned_nodt",
+  "pe_mode": "index_learned",
+  "config": {
+    "name": "index_learned_nodt",
+    "pe_mode": "index_learned",
+    "drop_features": [
+      2
+    ],
+    "d_model": 128,
+    "n_heads": 4,
+    "n_layers": 3,
+    "ff": 256,
+    "dropout": 0.1,
+    "lr": 0.0008,
+    "weight_decay": 0.01,
+    "batch_size": 1024,
+    "epochs": 20,
+    "seed": 42
+  },
+  "best_epoch": 19,
+  "train_minutes": 2.86,
+  "n_params": 438530,
+  "val": {
+    "mean_km": 4.648806571960449,
+    "median_km": 2.0111398696899414,
+    "p90_km": 11.025321960449219,
+    "n": 90756
+  },
+  "test": {
+    "mean_km": 4.782047271728516,
+    "median_km": 1.9837918281555176,
+    "p90_km": 10.932698440551773,
+    "n": 87657
+  },
+  "baselines_test": {
+    "cv_sog": {
+      "mean_km": 5.507169246673584,
+      "median_km": 2.252514123916626,
+      "p90_km": 12.700804519653323,
+      "n": 87657
+    },
+    "cv_fd": {
+      "mean_km": 9.23276138305664,
+      "median_km": 2.7497453689575195,
+      "p90_km": 13.957836723327652,
+      "n": 87657
+    }
+  }
+}

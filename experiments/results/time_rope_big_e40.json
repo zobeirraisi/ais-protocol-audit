@@ -1,0 +1,51 @@
+{
+  "name": "time_rope_big_e40",
+  "pe_mode": "time_rope",
+  "arch": "transformer",
+  "config": {
+    "d_model": 256,
+    "n_heads": 8,
+    "n_layers": 6,
+    "ff": 1024,
+    "dropout": 0.1,
+    "lr": 0.0004,
+    "weight_decay": 0.01,
+    "batch_size": 1024,
+    "epochs": 40,
+    "name": "time_rope_big_e40",
+    "pe_mode": "time_rope",
+    "seed": 42
+  },
+  "label_budget": null,
+  "pretrained": null,
+  "n_train_used": 421587,
+  "best_epoch": 35,
+  "train_minutes": 33.67,
+  "n_params": 5007368,
+  "val": {
+    "mean_km": 4.534721851348877,
+    "median_km": 2.0121712684631348,
+    "p90_km": 10.750609874725342,
+    "n": 90756
+  },
+  "test": {
+    "mean_km": 4.6927714347839355,
+    "median_km": 1.9874131679534912,
+    "p90_km": 10.661448669433597,
+    "n": 87657
+  },
+  "baselines_test": {
+    "cv_sog": {
+      "mean_km": 5.507169246673584,
+      "median_km": 2.252514123916626,
+      "p90_km": 12.700804519653323,
+      "n": 87657
+    },
+    "cv_fd": {
+      "mean_km": 9.23276138305664,
+      "median_km": 2.7497453689575195,
+      "p90_km": 13.957836723327652,
+      "n": 87657
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "time_linear",
+  "pe_mode": "time_linear",
+  "arch": "transformer",
+  "config": {
+    "d_model": 128,
+    "n_heads": 4,
+    "n_layers": 3,
+    "ff": 256,
+    "dropout": 0.1,
+    "lr": 0.0008,
+    "weight_decay": 0.01,
+    "batch_size": 1024,
+    "epochs": 20,
+    "name": "time_linear",
+    "pe_mode": "time_linear",
+    "seed": 42
+  },
+  "label_budget": null,
+  "pretrained": null,
+  "n_train_used": 421587,
+  "best_epoch": 19,
+  "train_minutes": 2.75,
+  "n_params": 432770,
+  "val": {
+    "mean_km": 4.665952682495117,
+    "median_km": 2.041348934173584,
+    "p90_km": 11.048474311828613,
+    "n": 90756
+  },
+  "test": {
+    "mean_km": 4.8190016746521,
+    "median_km": 2.0223076343536377,
+    "p90_km": 10.945082473754887,
+    "n": 87657
+  },
+  "baselines_test": {
+    "cv_sog": {
+      "mean_km": 5.507169246673584,
+      "median_km": 2.252514123916626,
+      "p90_km": 12.700804519653323,
+      "n": 87657
+    },
+    "cv_fd": {
+      "mean_km": 9.23276138305664,
+      "median_km": 2.7497453689575195,
+      "p90_km": 13.957836723327652,
+      "n": 87657
+    }
+  }
+}

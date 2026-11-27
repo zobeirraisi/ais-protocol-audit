@@ -1,0 +1,230 @@
+{
+  "n_test_gaps": 3528,
+  "mean_error_km": {
+    "MGFormer-inspired": 0.9916872382164001,
+    "Compact encoder": 1.0345977544784546,
+    "Linear interpolation": 1.619767427444458
+  },
+  "spearman_vs_mgformer_error": {
+    "chord": -0.0634482158168029,
+    "path": 0.04959160607836271,
+    "tortuosity": 0.4084795088980454,
+    "speed": 0.0653284058043846
+  },
+  "worst_5pct_share_of_total_error": 0.22387763857841492,
+  "worst_5pct_profile": {
+    "median_chord_km": 13.834742006228563,
+    "median_tortuosity": 1.4112061473017568,
+    "median_speed_kn": 8.33934081142599
+  },
+  "worst_10pct_share_of_total_error": 0.3263418972492218,
+  "worst_10pct_profile": {
+    "median_chord_km": 15.52263008495654,
+    "median_tortuosity": 1.2439092067429462,
+    "median_speed_kn": 7.926610247655349
+  },
+  "all_profile": {
+    "median_chord_km": 26.566007453488997,
+    "median_tortuosity": 1.0243348652289446,
+    "median_speed_kn": 7.7853736443953085
+  },
+  "by_tortuosity": [
+    {
+      "bin": "tortuosity [1, 1.05)",
+      "n": 2127,
+      "MGFormer-inspired": 0.7379304766654968,
+      "Compact encoder": 0.7762348651885986,
+      "Linear interpolation": 0.9897438883781433,
+      "mgformer_better_share": 0.5195110484250117
+    },
+    {
+      "bin": "tortuosity [1.05, 1.2)",
+      "n": 470,
+      "MGFormer-inspired": 1.2603881359100342,
+      "Compact encoder": 1.3835597038269043,
+      "Linear interpolation": 3.167732000350952,
+      "mgformer_better_share": 0.8319148936170213
+    },
+    {
+      "bin": "tortuosity [1.2, 1.5)",
+      "n": 140,
+      "MGFormer-inspired": 1.453078269958496,
+      "Compact encoder": 1.5199856758117676,
+      "Linear interpolation": 2.748476266860962,
+      "mgformer_better_share": 0.7785714285714286
+    },
+    {
+      "bin": "tortuosity [1.5, 2.5)",
+      "n": 197,
+      "MGFormer-inspired": 1.295147180557251,
+      "Compact encoder": 1.387869119644165,
+      "Linear interpolation": 2.189784049987793,
+      "mgformer_better_share": 0.6852791878172588
+    },
+    {
+      "bin": "tortuosity [2.5, 1e+09)",
+      "n": 593,
+      "MGFormer-inspired": 1.4791830778121948,
+      "Compact encoder": 1.4536144733428955,
+      "Linear interpolation": 2.1995651721954346,
+      "mgformer_better_share": 0.5986509274873525
+    }
+  ],
+  "by_speed": [
+    {
+      "bin": "speed kn [0, 1)",
+      "n": 154,
+      "MGFormer-inspired": 0.2388206571340561,
+      "Compact encoder": 0.24657563865184784,
+      "Linear interpolation": 0.02698824554681778,
+      "mgformer_better_share": 0.006493506493506494
+    },
+    {
+      "bin": "speed kn [1, 5)",
+      "n": 1038,
+      "MGFormer-inspired": 0.9430528879165649,
+      "Compact encoder": 0.9532409906387329,
+      "Linear interpolation": 1.2968288660049438,
+      "mgformer_better_share": 0.6001926782273603
+    },
+    {
+      "bin": "speed kn [5, 10)",
+      "n": 1117,
+      "MGFormer-inspired": 1.2233716249465942,
+      "Compact encoder": 1.192893385887146,
+      "Linear interpolation": 1.8988029956817627,
+      "mgformer_better_share": 0.6042972247090421
+    },
+    {
+      "bin": "speed kn [10, 15)",
+      "n": 1106,
+      "MGFormer-inspired": 0.8469173908233643,
+      "Compact encoder": 0.9813530445098877,
+      "Linear interpolation": 1.7003031969070435,
+      "mgformer_better_share": 0.6582278481012658
+    },
+    {
+      "bin": "speed kn [15, 20)",
+      "n": 104,
+      "MGFormer-inspired": 1.5109913349151611,
+      "Compact encoder": 1.6855227947235107,
+      "Linear interpolation": 2.9886584281921387,
+      "mgformer_better_share": 0.5961538461538461
+    }
+  ],
+  "by_chord": [
+    {
+      "bin": "chord km [0, 1)",
+      "n": 310,
+      "MGFormer-inspired": 0.6589111089706421,
+      "Compact encoder": 0.691293478012085,
+      "Linear interpolation": 0.7427937984466553,
+      "mgformer_better_share": 0.4064516129032258
+    },
+    {
+      "bin": "chord km [1, 5)",
+      "n": 360,
+      "MGFormer-inspired": 1.5288214683532715,
+      "Compact encoder": 1.5548943281173706,
+      "Linear interpolation": 2.359449863433838,
+      "mgformer_better_share": 0.6944444444444444
+    },
+    {
+      "bin": "chord km [5, 10)",
+      "n": 462,
+      "MGFormer-inspired": 1.1324692964553833,
+      "Compact encoder": 1.0841341018676758,
+      "Linear interpolation": 1.4052858352661133,
+      "mgformer_better_share": 0.4935064935064935
+    },
+    {
+      "bin": "chord km [10, 20)",
+      "n": 350,
+      "MGFormer-inspired": 1.3184921741485596,
+      "Compact encoder": 1.2133855819702148,
+      "Linear interpolation": 1.9958096742630005,
+      "mgformer_better_share": 0.6342857142857142
+    },
+    {
+      "bin": "chord km [20, 30)",
+      "n": 474,
+      "MGFormer-inspired": 0.9773670434951782,
+      "Compact encoder": 0.9773406982421875,
+      "Linear interpolation": 1.4631975889205933,
+      "mgformer_better_share": 0.5337552742616034
+    },
+    {
+      "bin": "chord km [30, 1e+09)",
+      "n": 1572,
+      "MGFormer-inspired": 0.8244844675064087,
+      "Compact encoder": 0.9460455179214478,
+      "Linear interpolation": 1.6498347520828247,
+      "mgformer_better_share": 0.6463104325699746
+    }
+  ],
+  "by_type": [
+    {
+      "type": "Cargo",
+      "n": 1051,
+      "MGFormer-inspired": 0.7501614689826965,
+      "Compact encoder": 0.8747383952140808,
+      "Linear interpolation": 1.5386192798614502
+    },
+    {
+      "type": "Fishing",
+      "n": 723,
+      "MGFormer-inspired": 0.912085235118866,
+      "Compact encoder": 0.862420916557312,
+      "Linear interpolation": 1.2040209770202637
+    },
+    {
+      "type": "Other",
+      "n": 118,
+      "MGFormer-inspired": 2.2865633964538574,
+      "Compact encoder": 2.2262473106384277,
+      "Linear interpolation": 2.6978235244750977
+    },
+    {
+      "type": "Passenger",
+      "n": 493,
+      "MGFormer-inspired": 1.727405309677124,
+      "Compact encoder": 1.823747992515564,
+      "Linear interpolation": 2.9652576446533203
+    },
+    {
+      "type": "Pleasure",
+      "n": 276,
+      "MGFormer-inspired": 0.5916294455528259,
+      "Compact encoder": 0.5168081521987915,
+      "Linear interpolation": 0.5031995177268982
+    },
+    {
+      "type": "Sailing",
+      "n": 212,
+      "MGFormer-inspired": 0.9976463913917542,
+      "Compact encoder": 0.8407427072525024,
+      "Linear interpolation": 0.9904019236564636
+    },
+    {
+      "type": "Tanker",
+      "n": 547,
+      "MGFormer-inspired": 0.8392221331596375,
+      "Compact encoder": 0.9676054120063782,
+      "Linear interpolation": 1.7434532642364502
+    },
+    {
+      "type": "Tug",
+      "n": 74,
+      "MGFormer-inspired": 0.923065721988678,
+      "Compact encoder": 0.9125337600708008,
+      "Linear interpolation": 1.347141146659851
+    },
+    {
+      "type": "Unknown",
+      "n": 34,
+      "MGFormer-inspired": 0.8011168241500854,
+      "Compact encoder": 0.8144556283950806,
+      "Linear interpolation": 1.309485673904419
+    }
+  ]
+}

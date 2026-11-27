@@ -1,0 +1,26 @@
+# Duplicate of mg_mmsi whose only purpose is to leave a checkpoint behind for
+# the qualitative figure. Reported numbers come from mg_mmsi, not from this run.
+# MGFormer reimplementation (waypoint graph + GGNN + bidirectional transformer)
+# Gap-imputation comparator on the protocol built by src/windows_impute.py
+# (contiguous 11-of-36-step gap, 30.6% missing, identical holes for every model).
+name: mgfig_mmsi
+model: mgformer
+windows: windows_tf.npz
+protocol: impute_mmsi.npz
+tag: mmsi
+d_model: 128
+n_heads: 4
+n_layers: 4
+ff: 256
+dropout: 0.1
+d_graph: 64
+ggnn_steps: 3
+lr: 0.0006
+weight_decay: 0.01
+batch_size: 256
+eval_batch_size: 2048
+epochs: 40
+w_motion: 0.5
+w_consist: 0.1
+seed: 42
+save_ckpt: experiments/pretrained/mgfig_mmsi.pt

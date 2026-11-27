@@ -1,0 +1,26 @@
+# Causal vessel-leakage experiment (make_causal_leak_windows.py): fixed test set, training set varied.
+# TrAISformer tuning variant 'tf_mmsi_small' on the vessel-disjoint split.
+# Sweep exists so the published baseline is reported at its best
+# achievable vessel-disjoint setting, not at its default one.
+name: tfc_early_h25_s43
+windows: windows_tf_causal_early_h25.npz
+n_layers: 4
+n_heads: 8
+embed_dims: [128, 128, 64, 64]     # -> d_model 384
+dropout: 0.2
+lr: 0.0006
+weight_decay: 0.1
+batch_size: 256
+eval_batch_size: 2048
+warmup_steps: 200
+epochs: 30
+temperature: 1.0
+n_samples: 16
+seed: 43
+
+val_samples: 8
+# Published TrAISformer loss and decoder (released code defaults); see model_traisformer.py
+blur_n: 2
+blur_w: 1.0
+top_k: 10
+r_vicinity: 40

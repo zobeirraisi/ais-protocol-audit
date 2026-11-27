@@ -1,0 +1,12 @@
+d_model: 256
+n_heads: 8
+n_layers: 6
+ff: 1024
+dropout: 0.1
+lr: 0.0004
+weight_decay: 0.01
+batch_size: 1024
+epochs: 20
+name: none_big_s44
+pe_mode: none
+seed: 44

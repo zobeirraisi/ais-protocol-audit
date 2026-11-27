@@ -1,0 +1,31 @@
+# AISFormer
+# Reimplementation from the published description (see src/model_aisformer.py):
+# TrAISformer's four-hot classification representation with the attention
+# replaced by a causal frequency-aware block. Representation, loss, decoder,
+# trainer and schedule are held identical to the TrAISformer comparator so the
+# attention mechanism is the only variable.
+name: af_mmsi
+model: aisformer
+windows: windows_tf.npz
+n_layers: 8
+n_heads: 8
+embed_dims: [256, 256, 128, 128]   # -> d_model 768
+dropout: 0.1
+lr: 0.0006
+weight_decay: 0.1
+batch_size: 256
+eval_batch_size: 2048
+warmup_steps: 200
+epochs: 30
+temperature: 1.0
+n_samples: 16
+seed: 42
+val_samples: 8
+n_modes: 16
+decomp_kernel: 5
+d_freq: 96
+# Published TrAISformer loss and decoder (released code defaults); see model_traisformer.py
+blur_n: 2
+blur_w: 1.0
+top_k: 10
+r_vicinity: 40

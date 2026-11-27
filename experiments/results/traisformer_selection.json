@@ -1,0 +1,21 @@
+{
+  "TrAISformer": {
+    "selected": "tf_mmsi_small",
+    "candidates": {
+      "tf_mmsi_d3": 4.977266788482666,
+      "tf_mmsi_small": 4.981821537017822,
+      "tf_mmsi_lr2": 5.106007099151611,
+      "tf_mmsi": 5.174576759338379
+    }
+  },
+  "AISFormer": {
+    "selected": "af_mmsi_small",
+    "candidates": {
+      "af_mmsi_small": 5.1587371826171875,
+      "af_mmsi_m8": 5.176562309265137,
+      "af_mmsi": 5.177792072296143,
+      "af_mmsi_lr2": 5.2098212242126465,
+      "af_mmsi_d3": 5.286388874053955
+    }
+  }
+}

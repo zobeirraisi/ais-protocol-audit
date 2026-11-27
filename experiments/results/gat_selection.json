@@ -1,0 +1,37 @@
+{
+  "selected": "gat_mmsi_do2",
+  "candidates": {
+    "gat_mmsi_do2": 3.786194324493408,
+    "gat_mmsi_lr3": 4.326197624206543,
+    "gat_mmsi_l4": 4.358072280883789,
+    "gat_mmsi_gh8": 4.378378391265869,
+    "gat_mmsi": 4.462625026702881,
+    "gat_mmsi_d256": 7.237843036651611
+  },
+  "health": {
+    "gat_mmsi": {
+      "verdict": "ok",
+      "detail": "213/36,100 steps dropped (0.6%)"
+    },
+    "gat_mmsi_l4": {
+      "verdict": "ok",
+      "detail": "35/36,100 steps dropped (0.1%)"
+    },
+    "gat_mmsi_d256": {
+      "verdict": "stalled",
+      "detail": "validation error frozen over the last 25 of 100 epochs; best checkpoint from epoch 4"
+    },
+    "gat_mmsi_lr3": {
+      "verdict": "ok",
+      "detail": "0/36,100 steps dropped (0.0%)"
+    },
+    "gat_mmsi_do2": {
+      "verdict": "ok",
+      "detail": "0/36,100 steps dropped (0.0%)"
+    },
+    "gat_mmsi_gh8": {
+      "verdict": "ok",
+      "detail": "6,189/36,100 steps dropped (17.1%)"
+    }
+  }
+}

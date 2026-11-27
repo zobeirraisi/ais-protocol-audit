@@ -1,0 +1,23 @@
+# Within-family capacity sweep for the leakage-gap measurement (TrAISformer, published protocol).
+# TrAISformer, published architecture, on the vessel-disjoint (MMSI) split.
+name: tfcap_s3_vessel_s44
+windows: windows_tf.npz
+n_layers: 3
+n_heads: 8
+embed_dims: [96, 96, 48, 48]
+dropout: 0.2
+lr: 0.0006
+weight_decay: 0.1
+batch_size: 256
+eval_batch_size: 2048
+warmup_steps: 200
+epochs: 30
+temperature: 1.0
+n_samples: 16
+seed: 44
+val_samples: 8
+# Published TrAISformer loss and decoder (released code defaults); see model_traisformer.py
+blur_n: 2
+blur_w: 1.0
+top_k: 10
+r_vicinity: 40

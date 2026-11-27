@@ -1,0 +1,51 @@
+{
+  "name": "index_rope_big_s44",
+  "pe_mode": "index_rope",
+  "arch": "transformer",
+  "config": {
+    "d_model": 256,
+    "n_heads": 8,
+    "n_layers": 6,
+    "ff": 1024,
+    "dropout": 0.1,
+    "lr": 0.0004,
+    "weight_decay": 0.01,
+    "batch_size": 1024,
+    "epochs": 20,
+    "name": "index_rope_big_s44",
+    "pe_mode": "index_rope",
+    "seed": 44
+  },
+  "label_budget": null,
+  "pretrained": null,
+  "n_train_used": 421587,
+  "best_epoch": 19,
+  "train_minutes": 17.31,
+  "n_params": 5007368,
+  "val": {
+    "mean_km": 4.5963826179504395,
+    "median_km": 2.024785041809082,
+    "p90_km": 10.939708232879639,
+    "n": 90756
+  },
+  "test": {
+    "mean_km": 4.733105182647705,
+    "median_km": 1.9865193367004395,
+    "p90_km": 10.843341636657719,
+    "n": 87657
+  },
+  "baselines_test": {
+    "cv_sog": {
+      "mean_km": 5.507169246673584,
+      "median_km": 2.252514123916626,
+      "p90_km": 12.700804519653323,
+      "n": 87657
+    },
+    "cv_fd": {
+      "mean_km": 9.23276138305664,
+      "median_km": 2.7497453689575195,
+      "p90_km": 13.957836723327652,
+      "n": 87657
+    }
+  }
+}

@@ -1,0 +1,13 @@
+d_model: 128
+n_heads: 4
+n_layers: 3
+ff: 256
+dropout: 0.1
+lr: 0.0008
+weight_decay: 0.01
+batch_size: 1024
+epochs: 20
+name: index_learned_h2_s43
+pe_mode: index_learned
+seed: 43
+samples: samples_h2.npz

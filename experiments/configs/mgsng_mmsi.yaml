@@ -1,0 +1,24 @@
+# MGFormer-inspired, ARTICLE-SPECIFIED training setup (no graph). Hyper-parameters and loss taken from
+# the article's Section 5.1.2 / 4.3.2: 2 encoder layers, 2 heads, FFN 1024, dropout 0.3,
+# lr 1e-3, weight decay 5e-4, batch 20, 100 epochs [run at batch 64 and 60 epochs for compute], loss = 5*position + SOG + periodic COG.
+# Graph construction, feature set and graph injection remain reconstructions (see model_mgformer.py).
+name: mgsng_mmsi
+model: mgformer_nograph
+windows: windows_tf.npz
+protocol: impute_mmsi.npz
+tag: mmsi
+d_model: 128
+n_heads: 2
+n_layers: 2
+ff: 1024
+dropout: 0.3
+d_graph: 64
+ggnn_steps: 3
+lr: 0.001
+weight_decay: 0.0005
+batch_size: 64
+eval_batch_size: 2048
+epochs: 60
+loss: article
+alpha: 5.0
+seed: 42

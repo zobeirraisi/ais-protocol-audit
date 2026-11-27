@@ -1,0 +1,17 @@
+name: r2_gatnose_vessel_s47
+windows: windows_tf.npz
+neighbors: nbr_tf.npz
+d_model: 128
+n_heads: 4
+n_layers: 2
+ff: 256
+dropout: 0.2
+ffn_layers: 2
+gat_heads: 4
+lr: 0.001
+batch_size: 128
+eval_batch_size: 2048
+epochs: 100
+seed: 47
+spatial: false
+save_per_window: true

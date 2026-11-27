@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Code and split manifests for 'Protocol before progress: Leakage-aware evaluation of AIS-based vessel trajectory prediction'"
+version: "1.4.0"
+date-released: "2026-11-27"
+license: MIT
+authors:
+  - family-names: Raisi
+    given-names: Zobeir
+    orcid: "https://orcid.org/0000-0002-1591-4492"
+    affiliation: "Chabahar Maritime University"
+  - family-names: Nazarzehi Had
+    given-names: Vali Mohammad
+    orcid: "https://orcid.org/0000-0003-3261-6320"
+    affiliation: "Chabahar Maritime University"
+repository-code: "https://github.com/zobeirraisi/ais-protocol-audit"
+doi: "10.5281/zenodo.22868234"
+preferred-citation:
+  type: article
+  title: "Protocol before progress: Leakage-aware evaluation of AIS-based vessel trajectory prediction"
+  authors:
+    - family-names: Raisi
+      given-names: Zobeir
+    - family-names: Nazarzehi Had
+      given-names: Vali Mohammad
+  journal: "Results in Engineering"
+  volume: 32
+  start: 114381
+  year: 2026
+  doi: "10.1016/j.rineng.2026.114381"

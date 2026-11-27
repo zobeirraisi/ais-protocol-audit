@@ -1,0 +1,614 @@
+[
+ {
+  "id": "dma:r2_af_vessel_s42",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_af_vessel_s42.yaml"
+  ],
+  "done": "experiments/results/r2_af_vessel_s42.json",
+  "est": 12
+ },
+ {
+  "id": "dma:r2_af_vessel_s43",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_af_vessel_s43.yaml"
+  ],
+  "done": "experiments/results/r2_af_vessel_s43.json",
+  "est": 12
+ },
+ {
+  "id": "dma:r2_af_vessel_s44",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_af_vessel_s44.yaml"
+  ],
+  "done": "experiments/results/r2_af_vessel_s44.json",
+  "est": 12
+ },
+ {
+  "id": "noaa:r2_af_vessel_s42",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_af_vessel_s42.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_af_vessel_s42.json",
+  "est": 12
+ },
+ {
+  "id": "noaa:r2_af_vessel_s43",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_af_vessel_s43.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_af_vessel_s43.json",
+  "est": 12
+ },
+ {
+  "id": "noaa:r2_af_vessel_s44",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_af_vessel_s44.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_af_vessel_s44.json",
+  "est": 12
+ },
+ {
+  "id": "dma:r2_tf_vessel_s42",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_tf_vessel_s42.yaml"
+  ],
+  "done": "experiments/results/r2_tf_vessel_s42.json",
+  "est": 10
+ },
+ {
+  "id": "dma:r2_tf_vessel_s43",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_tf_vessel_s43.yaml"
+  ],
+  "done": "experiments/results/r2_tf_vessel_s43.json",
+  "est": 10
+ },
+ {
+  "id": "dma:r2_tf_vessel_s44",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_tf_vessel_s44.yaml"
+  ],
+  "done": "experiments/results/r2_tf_vessel_s44.json",
+  "est": 10
+ },
+ {
+  "id": "dma:r2_tf_region_s42",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_tf_region_s42.yaml"
+  ],
+  "done": "experiments/results/r2_tf_region_s42.json",
+  "est": 10
+ },
+ {
+  "id": "dma:r2_tf_region_s43",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_tf_region_s43.yaml"
+  ],
+  "done": "experiments/results/r2_tf_region_s43.json",
+  "est": 10
+ },
+ {
+  "id": "dma:r2_tf_region_s44",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_tf_region_s44.yaml"
+  ],
+  "done": "experiments/results/r2_tf_region_s44.json",
+  "est": 10
+ },
+ {
+  "id": "noaa:r2_tf_vessel_s42",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_tf_vessel_s42.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_tf_vessel_s42.json",
+  "est": 10
+ },
+ {
+  "id": "noaa:r2_tf_vessel_s43",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_tf_vessel_s43.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_tf_vessel_s43.json",
+  "est": 10
+ },
+ {
+  "id": "noaa:r2_tf_vessel_s44",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_tf_vessel_s44.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_tf_vessel_s44.json",
+  "est": 10
+ },
+ {
+  "id": "noaa:r2_tf_region_s42",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_tf_region_s42.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_tf_region_s42.json",
+  "est": 10
+ },
+ {
+  "id": "noaa:r2_tf_region_s43",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_tf_region_s43.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_tf_region_s43.json",
+  "est": 10
+ },
+ {
+  "id": "noaa:r2_tf_region_s44",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_tf_region_s44.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_tf_region_s44.json",
+  "est": 10
+ },
+ {
+  "id": "dma:r2_tfrel_vessel_s42",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_tfrel_vessel_s42.yaml"
+  ],
+  "done": "experiments/results/r2_tfrel_vessel_s42.json",
+  "est": 7
+ },
+ {
+  "id": "dma:r2_tfrel_vessel_s43",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_tfrel_vessel_s43.yaml"
+  ],
+  "done": "experiments/results/r2_tfrel_vessel_s43.json",
+  "est": 7
+ },
+ {
+  "id": "dma:r2_tfrel_vessel_s44",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_tfrel_vessel_s44.yaml"
+  ],
+  "done": "experiments/results/r2_tfrel_vessel_s44.json",
+  "est": 7
+ },
+ {
+  "id": "dma:r2_tfrel_region_s42",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_tfrel_region_s42.yaml"
+  ],
+  "done": "experiments/results/r2_tfrel_region_s42.json",
+  "est": 7
+ },
+ {
+  "id": "dma:r2_tfrel_region_s43",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_tfrel_region_s43.yaml"
+  ],
+  "done": "experiments/results/r2_tfrel_region_s43.json",
+  "est": 7
+ },
+ {
+  "id": "dma:r2_tfrel_region_s44",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_tfrel_region_s44.yaml"
+  ],
+  "done": "experiments/results/r2_tfrel_region_s44.json",
+  "est": 7
+ },
+ {
+  "id": "noaa:r2_tfrel_vessel_s42",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_tfrel_vessel_s42.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_tfrel_vessel_s42.json",
+  "est": 7
+ },
+ {
+  "id": "noaa:r2_tfrel_vessel_s43",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_tfrel_vessel_s43.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_tfrel_vessel_s43.json",
+  "est": 7
+ },
+ {
+  "id": "noaa:r2_tfrel_vessel_s44",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_tfrel_vessel_s44.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_tfrel_vessel_s44.json",
+  "est": 7
+ },
+ {
+  "id": "noaa:r2_tfrel_region_s42",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_tfrel_region_s42.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_tfrel_region_s42.json",
+  "est": 7
+ },
+ {
+  "id": "noaa:r2_tfrel_region_s43",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_tfrel_region_s43.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_tfrel_region_s43.json",
+  "est": 7
+ },
+ {
+  "id": "noaa:r2_tfrel_region_s44",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_traisformer.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_tfrel_region_s44.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_tfrel_region_s44.json",
+  "est": 7
+ },
+ {
+  "id": "noaa:r2_ours_vessel_s42",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_ours_tf.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_ours_vessel_s42.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_ours_vessel_s42.json",
+  "est": 5
+ },
+ {
+  "id": "noaa:r2_ours_vessel_s43",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_ours_tf.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_ours_vessel_s43.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_ours_vessel_s43.json",
+  "est": 5
+ },
+ {
+  "id": "noaa:r2_ours_vessel_s44",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_ours_tf.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_ours_vessel_s44.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_ours_vessel_s44.json",
+  "est": 5
+ },
+ {
+  "id": "dma:r2_gat_vessel_s42",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_gat_vessel_s42.yaml"
+  ],
+  "done": "experiments/results/r2_gat_vessel_s42.json",
+  "est": 3
+ },
+ {
+  "id": "dma:r2_gat_vessel_s43",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_gat_vessel_s43.yaml"
+  ],
+  "done": "experiments/results/r2_gat_vessel_s43.json",
+  "est": 3
+ },
+ {
+  "id": "dma:r2_gat_vessel_s44",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_gat_vessel_s44.yaml"
+  ],
+  "done": "experiments/results/r2_gat_vessel_s44.json",
+  "est": 3
+ },
+ {
+  "id": "dma:r2_gat_vessel_s45",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_gat_vessel_s45.yaml"
+  ],
+  "done": "experiments/results/r2_gat_vessel_s45.json",
+  "est": 3
+ },
+ {
+  "id": "dma:r2_gat_vessel_s46",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_gat_vessel_s46.yaml"
+  ],
+  "done": "experiments/results/r2_gat_vessel_s46.json",
+  "est": 3
+ },
+ {
+  "id": "dma:r2_gat_vessel_s47",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_gat_vessel_s47.yaml"
+  ],
+  "done": "experiments/results/r2_gat_vessel_s47.json",
+  "est": 3
+ },
+ {
+  "id": "dma:r2_gatnose_vessel_s42",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_gatnose_vessel_s42.yaml"
+  ],
+  "done": "experiments/results/r2_gatnose_vessel_s42.json",
+  "est": 3
+ },
+ {
+  "id": "dma:r2_gatnose_vessel_s43",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_gatnose_vessel_s43.yaml"
+  ],
+  "done": "experiments/results/r2_gatnose_vessel_s43.json",
+  "est": 3
+ },
+ {
+  "id": "dma:r2_gatnose_vessel_s44",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_gatnose_vessel_s44.yaml"
+  ],
+  "done": "experiments/results/r2_gatnose_vessel_s44.json",
+  "est": 3
+ },
+ {
+  "id": "dma:r2_gatnose_vessel_s45",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_gatnose_vessel_s45.yaml"
+  ],
+  "done": "experiments/results/r2_gatnose_vessel_s45.json",
+  "est": 3
+ },
+ {
+  "id": "dma:r2_gatnose_vessel_s46",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_gatnose_vessel_s46.yaml"
+  ],
+  "done": "experiments/results/r2_gatnose_vessel_s46.json",
+  "est": 3
+ },
+ {
+  "id": "dma:r2_gatnose_vessel_s47",
+  "corpus": "dma",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/dma/r2_gatnose_vessel_s47.yaml"
+  ],
+  "done": "experiments/results/r2_gatnose_vessel_s47.json",
+  "est": 3
+ },
+ {
+  "id": "noaa:r2_gat_vessel_s42",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_gat_vessel_s42.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_gat_vessel_s42.json",
+  "est": 3
+ },
+ {
+  "id": "noaa:r2_gat_vessel_s43",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_gat_vessel_s43.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_gat_vessel_s43.json",
+  "est": 3
+ },
+ {
+  "id": "noaa:r2_gat_vessel_s44",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_gat_vessel_s44.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_gat_vessel_s44.json",
+  "est": 3
+ },
+ {
+  "id": "noaa:r2_gatnose_vessel_s42",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_gatnose_vessel_s42.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_gatnose_vessel_s42.json",
+  "est": 3
+ },
+ {
+  "id": "noaa:r2_gatnose_vessel_s43",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_gatnose_vessel_s43.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_gatnose_vessel_s43.json",
+  "est": 3
+ },
+ {
+  "id": "noaa:r2_gatnose_vessel_s44",
+  "corpus": "noaa",
+  "cmd": [
+   "python",
+   "src/train_gat.py",
+   "--config",
+   "experiments/configs_r2/noaa/r2_gatnose_vessel_s44.yaml"
+  ],
+  "done": "experiments/results_noaa/r2_gatnose_vessel_s44.json",
+  "est": 3
+ }
+]
